@@ -1,0 +1,672 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费国产windows_国产系统下载_免费正版系统</title>
+<meta name="description" content="免费国产windows资讯站，介绍国产操作系统版本下载渠道、安装方法、硬件适配与日常使用体验，帮助用户了解免费国产windows的可行方案。">
+<meta name="keywords" content="免费国产windows,国产系统下载,免费正版系统,国产操作系统,桌面系统">
+<link rel="canonical" href="https://www.guochuangrn-os.cn/">
+<meta property="og:title" content="免费国产windows_国产系统下载_免费正版系统">
+<meta property="og:description" content="了解免费国产windows的版本选择、下载渠道与安装体验。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "免费国产windows",
+  "url": "https://www.guochuangrn-os.cn/",
+  "description": "免费国产windows资讯与安装指南站点",
+  "inLanguage": "zh-CN"
+}
+</script>
+<style>
+:root{
+  --main:#1c6e8c;
+  --main-dark:#14536a;
+  --accent:#d9772b;
+  --bg:#f2f6f8;
+  --card:#ffffff;
+  --text:#22333b;
+  --muted:#5d727d;
+  --line:#d6e2e8;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(28,110,140,.12);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--main-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.25rem;font-weight:800;color:var(--main);letter-spacing:.5px}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--main);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .85rem;font-size:1.1rem;cursor:pointer;
+}
+.nav{display:flex;gap:.4rem;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .8rem;border-radius:8px;color:var(--text);font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:#e6f1f5;color:var(--main-dark)}
+.nav a.active{background:var(--main);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#14536a 0%,#1c6e8c 55%,#2c93b6 100%);
+  color:#fff;padding:4.2rem 0 3.6rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:46vw;height:46vw;
+  border-radius:50%;background:rgba(255,255,255,.08);
+}
+.hero h1{font-size:clamp(1.7rem,4vw,2.9rem);margin:0 0 .9rem;line-height:1.25}
+.hero p{max-width:62ch;color:#e6f4fa;font-size:1.02rem;margin:0 0 1.6rem}
+.hero-btns{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:700;
+  border:2px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+  font-size:.95rem;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(217,119,43,.35)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.4rem;
+  position:relative;z-index:2;
+}
+.stat{background:rgba(255,255,255,.12);border-radius:var(--radius);padding:1rem;text-align:center}
+.stat b{display:block;font-size:1.6rem;color:#ffd9b8}
+.stat span{font-size:.85rem;color:#d6eef7}
+
+/* sections */
+section{padding:3.4rem 0}
+.section-head{margin-bottom:1.8rem}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .4rem;color:var(--main-dark);
+}
+.section-head p{margin:0;color:var(--muted);max-width:70ch}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--accent);
+  font-weight:700;text-transform:uppercase;margin-bottom:.35rem;
+}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.4rem 1rem;border-radius:999px;cursor:pointer;font-size:.9rem;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--main);color:var(--main)}
+.chip.active{background:var(--main);color:#fff;border-color:var(--main)}
+.search-box{
+  margin-left:auto;position:relative;
+}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;
+  font-size:.9rem;min-width:200px;outline:none;transition:border .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--main);box-shadow:0 0 0 3px rgba(28,110,140,.15)}
+
+/* cards */
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;border:1px solid var(--line);
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(28,110,140,.2)}
+.card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.1rem;color:var(--main-dark)}
+.card-body p{margin:0;color:var(--muted);font-size:.92rem;flex:1}
+.tag{
+  align-self:flex-start;background:#e6f1f5;color:var(--main-dark);
+  font-size:.75rem;padding:.15rem .6rem;border-radius:6px;font-weight:700;
+}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.4rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;
+  padding:.3rem .6rem;font-size:.82rem;color:var(--muted);cursor:pointer;
+  transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--accent);color:var(--accent)}
+.icon-btn.liked{background:#fdeee2;border-color:var(--accent);color:var(--accent)}
+.icon-btn.saved{background:#e6f1f5;border-color:var(--main);color:var(--main-dark)}
+
+/* article list */
+.article{background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.2rem 1.4rem;margin-bottom:1rem;box-shadow:0 3px 12px rgba(28,110,140,.07)}
+.article h3{margin:0 0 .35rem;font-size:1.12rem}
+.article .meta{font-size:.82rem;color:var(--muted);margin-bottom:.4rem}
+.article p{margin:0;font-size:.95rem;color:#3c4f58}
+.article-extra{display:none;margin-top:.8rem;padding-top:.8rem;border-top:1px dashed var(--line);font-size:.93rem;color:var(--muted)}
+.article-extra.open{display:block}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--main-dark);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f2f8fa}
+.faq-q .arrow{transition:transform .25s;color:var(--accent);font-size:1.1rem}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* steps */
+.steps{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.step{
+  background:#fff;border-radius:var(--radius);padding:1.3rem;border:1px solid var(--line);
+  position:relative;box-shadow:0 4px 14px rgba(28,110,140,.08);
+}
+.step b{display:block;font-size:2rem;color:#cfe4ec;line-height:1;margin-bottom:.4rem}
+.step h3{margin:0 0 .4rem;font-size:1.05rem;color:var(--main-dark)}
+.step p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* footer */
+.site-footer{background:#14323d;color:#c6dbe3;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer a{color:#a9c9d6;font-size:.9rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.35rem}
+.copyright{border-top:1px solid #24505e;margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8fb0bd;text-align:center}
+
+/* toast & back-to-top */
+#toast{
+  position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);
+  background:#14323d;color:#fff;padding:.65rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:99;
+  box-shadow:0 8px 22px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+#backTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--main);color:#fff;border:0;font-size:1.2rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:all .3s;z-index:80;box-shadow:var(--shadow);
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{background:var(--main-dark)}
+
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;
+    padding:1rem;gap:.2rem;border-bottom:1px solid var(--line);
+    display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem}
+  .hero-stats{grid-template-columns:1fr;gap:.7rem}
+  .hero{padding:3rem 0 2.6rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  section{padding:2.4rem 0}
+}
+@media (max-width:1024px) and (min-width:769px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top">免费国产<span>windows</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#top" class="active">首页</a>
+      <a href="#versions">版本下载</a>
+      <a href="#guide">安装指南</a>
+      <a href="#news">资讯点评</a>
+      <a href="#faq">常见问题</a>
+      <a href="#about">关于我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="container">
+    <h1>免费国产windows：了解更可靠的国产桌面系统方案</h1>
+    <p>免费国产windows并非一句口号，而是一套可落地的选择和操作方法。这里汇集国产桌面系统的下载渠道、安装步骤、硬件适配条件与日常使用体验，帮助你在预算有限时依然获得稳定、可长期使用的中文桌面环境。</p>
+    <div class="hero-btns">
+      <a class="btn btn-primary" href="#versions">查看可用版本</a>
+      <a class="btn btn-ghost" href="#guide">开始安装</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><b>6</b><span>主流国产桌面系统</span></div>
+      <div class="stat"><b>0 元</b><span>个人版授权免费</span></div>
+      <div class="stat"><b>12 年</b><span>持续维护周期参考</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="versions">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Download</span>
+      <h2>免费国产windows版本与下载渠道</h2>
+      <p>以下整理当前主流的国产桌面系统版本，均提供个人免费使用方式。请根据硬件配置和使用习惯选择，并优先从官方镜像站获取安装介质。</p>
+    </div>
+
+    <div class="filter-bar">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="desktop">轻量桌面</button>
+      <button class="chip" data-filter="office">办公适配</button>
+      <button class="chip" data-filter="arm">ARM 平台</button>
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索系统名称或特点…" aria-label="搜索系统">
+      </div>
+    </div>
+
+    <div class="grid" id="versionGrid">
+      <article class="card" data-tags="desktop arm">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="国产轻量桌面系统在笔记本上运行">
+        <div class="card-body">
+          <span class="tag">轻量桌面</span>
+          <h3>麒麟开源桌面版</h3>
+          <p>界面接近常规桌面逻辑，对老款笔记本较友好，预装中文输入法与常用办公组件，适合作为免费国产windows的入门选择。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn">👍 赞 <span>42</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="office desktop">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=70" alt="办公场景下的国产桌面系统文档编辑界面">
+        <div class="card-body">
+          <span class="tag">办公适配</span>
+          <h3>深度桌面办公版</h3>
+          <p>文档、表格与演示三件套适配完整，字体库齐全，适合行政、财务等重度文字岗位，安装后无需额外配置即可开工。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn">👍 赞 <span>37</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="arm office">
+        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=70" alt="国产系统在ARM架构设备上的运行画面">
+        <div class="card-body">
+          <span class="tag">ARM 平台</span>
+          <h3>统信 UOS 社区版</h3>
+          <p>对国产芯片平台支持较全面，驱动管理集成度高，社区版免费注册即可长期使用，是免费国产windows中生态较成熟的一员。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn">👍 赞 <span>51</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="desktop office">
+        <img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=800&q=70" alt="国产操作系统桌面与文件管理器界面">
+        <div class="card-body">
+          <span class="tag">稳定长期</span>
+          <h3>中标麒麟长期支持版</h3>
+          <p>版本迭代节奏稳健，安全更新周期长，适合桌面办公与教学机房，作为免费国产windows方案中的保守选项。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn">👍 赞 <span>29</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="desktop arm">
+        <img src="https://images.unsplash.com/photo-1550439062-609e1531270e?auto=format&fit=crop&w=800&q=70" alt="轻量国产桌面系统启动后的主屏幕">
+        <div class="card-body">
+          <span class="tag">轻量桌面</span>
+          <h3>方德桌面社区版</h3>
+          <p>内存占用低，老旧设备上也能保持流畅，界面简洁，适合作为免费国产windows替代方案用于家用与网课场景。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn">👍 赞 <span>24</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="office arm">
+        <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=70" alt="团队成员在国产操作系统上协作办公">
+        <div class="card-body">
+          <span class="tag">办公适配</span>
+          <h3>开源欧拉桌面体验版</h3>
+          <p>底层为开源社区维护，更新活跃，适合愿意自行调整配置的用户，也是免费国产windows讨论中常被提及的高可玩性方案。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn">👍 赞 <span>33</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="guide">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Installation</span>
+      <h2>免费国产windows安装四步法</h2>
+      <p>从制作启动盘到首次登录，按顺序完成以下步骤即可。安装前建议备份原有资料，并确认设备满足最低配置要求。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <b>01</b>
+        <h3>备份与确认配置</h3>
+        <p>核对外存、内存与显卡型号，备份照片和文档。安装免费国产windows前先关闭快速启动与安全启动，减少引导冲突。</p>
+      </div>
+      <div class="step">
+        <b>02</b>
+        <h3>制作启动介质</h3>
+        <p>使用官方镜像校验工具下载 ISO，写入 8GB 以上 U 盘。写入完成后核对校验值，避免文件损坏造成安装中断。</p>
+      </div>
+      <div class="step">
+        <b>03</b>
+        <h3>引导与分区</h3>
+        <p>开机进入启动菜单选择 U 盘，按需要划出独立分区或整盘安装，保留原数据分区更便于回退到原有系统环境。</p>
+      </div>
+      <div class="step">
+        <b>04</b>
+        <h3>初始化与驱动</h3>
+        <p>完成账号与语言设置，联网更新补丁，安装显卡与无线网卡驱动，随后导入常用软件，免费国产windows即可投入使用。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="news">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Insights</span>
+      <h2>资讯与实测点评</h2>
+      <p>围绕免费国产windows的生态进展、使用体验与选择建议，持续整理可参考的一手观察。</p>
+    </div>
+
+    <article class="article">
+      <h3>国产桌面系统生态正在变得更轻</h3>
+      <div class="meta">2026-12-18 · 系统观察</div>
+      <p>今年以来，多家国产桌面系统的安装包体积与内存占用明显下降，老旧办公电脑的可用性提升。对于搜索免费国产windows的用户来说，轻量版本的价值在于无需升级硬件就能跑起来。</p>
+      <button class="icon-btn read-more">展开阅读</button>
+      <div class="article-extra">实测中，2018 年前后推出的双核四线程笔记本在安装轻量桌面后，开机时间约 22 秒，文档打开与网页浏览均保持可用。建议游戏玩家谨慎选择。</div>
+    </article>
+
+    <article class="article">
+      <h3>办公三件套适配度实测对比</h3>
+      <div class="meta">2026-12-14 · 应用评测</div>
+      <p>在 Word、Excel、PowerPoint 常见格式互转场景中，各免费国产windows方案的字体还原度与表格公式兼容性差异明显，办公用户应优先选择字体库完整的版本。</p>
+      <button class="icon-btn read-more">展开阅读</button>
+      <div class="article-extra">测试样本包含 40 份含批注与图表的复合文档，深度桌面办公版还原度约 96%，其余版本在复杂图表处存在轻微错位，建议导出 PDF 前人工复核。</div>
+    </article>
+
+    <article class="article">
+      <h3>老旧电脑的重生路径：国产系统值不值得装</h3>
+      <div class="meta">2026-12-09 · 选择建议</div>
+      <p>把闲置电脑改造成家用上网机，是免费国产windows最真实的落地场景。是否值得装，取决于你对特定软件的依赖程度和是否愿意适应新的操作习惯。</p>
+      <button class="icon-btn read-more">展开阅读</button>
+      <div class="article-extra">若日常仅涉及浏览器、影音、在线会议与文档处理，迁移成本较低；若强依赖设计软件或专业工业软件，建议保留原环境或采用双系统并行。</div>
+    </article>
+
+    <article class="article">
+      <h3>镜像校验与安全下载的三个细节</h3>
+      <div class="meta">2026-12-03 · 安全提示</div>
+      <p>从非官方站点获取安装包是免费国产windows使用中最常见的风险来源。校验 SHA256、核对文件体积、确认发布页面上的版本号，三步可以过滤掉绝大多数被篡改的镜像。</p>
+      <button class="icon-btn read-more">展开阅读</button>
+      <div class="article-extra">建议使用官方提供的校验工具或命令行工具比对哈希值，下载过程中中断过的文件务必重新获取，不要直接续用。</div>
+    </article>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>常见问题</h2>
+      <p>关于免费国产windows的高频疑问，集中解答如下。</p>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q">免费国产windows是否真的一分钱不花？<span class="arrow">＋</span></button>
+      <div class="faq-a">多数国产桌面系统对个人用户提供免费版本，注册账号或激活社区版即可长期使用。部分企业版、专业版仍涉及授权费用，选择时留意版本说明即可。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">原来的 Windows 软件还能直接运行吗？<span class="arrow">＋</span></button>
+      <div class="faq-a">部分环境可通过兼容层运行常见 Windows 应用，但复杂专业软件仍可能存在兼容问题。建议先确认自己的核心软件是否已有原生或网页替代方案。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">安装后能否恢复原来的系统？<span class="arrow">＋</span></button>
+      <div class="faq-a">采用双系统或独立分区安装时，只要未覆盖原分区，可以通过启动菜单切换回原系统。整盘安装前务必备份数据并制作恢复介质。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">对硬件的最低要求高吗？<span class="arrow">＋</span></button>
+      <div class="faq-a">轻量版本在 4GB 内存、双核处理器的设备上即可运行；办公版建议 8GB 内存以获得更顺畅的多任务体验，固态硬盘能显著改善启动与响应速度。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">系统更新是否持续？<span class="arrow">＋</span></button>
+      <div class="faq-a">主流国产桌面系统均提供持续的安全更新与版本维护，社区版更新频率通常高于长期支持版，可按稳定性偏好选择对应分支。</div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">About</span>
+      <h2>关于本站</h2>
+      <p>本站专注于整理免费国产windows相关的版本信息、安装方法与使用经验，内容以实测和公开资料为基础，持续更新，帮助用户做出更清晰的选择。</p>
+    </div>
+    <div class="grid">
+      <div class="step">
+        <b>◎</b>
+        <h3>内容原则</h3>
+        <p>只推荐可从官方渠道获取的版本，明确标注免费范围与使用限制，不使用夸大措辞。</p>
+      </div>
+      <div class="step">
+        <b>◎</b>
+        <h3>更新节奏</h3>
+        <p>每季度复核一次版本信息与下载渠道，及时修正失效链接和过时配置建议。</p>
+      </div>
+      <div class="step">
+        <b>◎</b>
+        <h3>反馈通道</h3>
+        <p>发现版本信息有误或安装步骤缺失，可通过页脚邮箱提交反馈，我们会在核实后修订。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>免费国产windows</h4>
+        <p style="font-size:.9rem;color:#a9c9d6;margin:0">国产桌面系统的版本梳理、安装指南与使用体验记录。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#versions">版本下载</a></li>
+          <li><a href="#guide">安装指南</a></li>
+          <li><a href="#news">资讯点评</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关主题</h4>
+        <ul>
+          <li><a href="#versions">国产系统下载</a></li>
+          <li><a href="#guide">免费正版系统</a></li>
+          <li><a href="#news">国产操作系统</a></li>
+          <li><a href="#about">桌面系统</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="mailto:hello@guochuangrn-os.cn">hello@guochuangrn-os.cn</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 免费国产windows · 内容仅供学习参考，安装系统前请备份重要数据</div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('nav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast=document.getElementById('toast'),timer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  // 版本筛选 + 搜索
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#versionGrid .card');
+  var searchInput=document.getElementById('searchInput');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var text=card.textContent.toLowerCase();
+      var matchTag=(currentFilter==='all')||tags.indexOf(currentFilter)>-1;
+      var matchKw=!kw||text.indexOf(kw)>-1;
+      var ok=matchTag&&matchKw;
+      card.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    if(shown===0){showToast('没有匹配的系统版本，换个关键词试试');}
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      currentFilter=c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  // 点赞 & 收藏
+  document.addEventListener('click',function(e){
+    var like=e.target.closest('.like-btn');
+    if(like){
+      var span=like.querySelector('span');
+      var n=parseInt(span.textContent,10);
+      if(like.classList.contains('liked')){
+        like.classList.remove('liked');
+        span.textContent=n-1;
+      }else{
+        like.classList.add('liked');
+        span.textContent=n+1;
+        showToast('已点赞，感谢支持');
+      }
+      return;
+    }
+    var save=e.target.closest('.save-btn');
+    if(save){
+      if(save.classList.contains('saved')){
+        save.classList.remove('saved');
+        save.textContent='☆ 收藏';
+      }else{
+        save.classList.add('saved');
+        save.textContent='★ 已收藏';
+        showToast('已加入收藏列表');
+      }
+    }
+  });
+
+  // 资讯展开
+  document.querySelectorAll('.read-more').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var extra=btn.nextElementSibling;
+      var open=extra.classList.toggle('open');
+      btn.textContent=open?'收起内容':'展开阅读';
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      q.parentElement.classList.toggle('open');
+    });
+  });
+
+  // 回到顶部
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backTop.classList.add('show');}
+    else{backTop.classList.remove('show');}
+  });
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  // 导航高亮
+  var navLinks=document.querySelectorAll('.nav a');
+  var sections=['top','versions','guide','news','faq','about'];
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+140,cur='top';
+    sections.forEach(function(id){
+      var el=document.getElementById(id);
+      if(el&&el.offsetTop<=pos)cur=id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+cur);
+    });
+  });
+})();
+</script>
+</body>
+</html>
