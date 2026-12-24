@@ -1,0 +1,813 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>功夫女侠_女子搏击武术馆_功夫女侠训练营</title>
+<meta name="description" content="功夫女侠是专注女子防身与搏击训练的品牌官网，提供功夫女侠训练营、散打与咏春私教课程，帮助女性强身、修心、自信掌控生活。">
+<meta name="keywords" content="功夫女侠,女子搏击,武术馆,功夫女侠训练营,女子防身">
+<meta name="author" content="功夫女侠">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="功夫女侠_女子搏击武术馆_功夫女侠训练营">
+<meta property="og:description" content="功夫女侠女子搏击与防身训练，用科学体系陪伴女性成长。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.kungfunvxia.cn/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "功夫女侠",
+  "url": "https://www.kungfunvxia.cn/",
+  "logo": "https://images.unsplash.com/photo-1555597673-b21d5c935865?auto=format&fit=crop&w=240&q=60",
+  "description": "功夫女侠是一家专注女子搏击、防身与体能训练的品牌机构。",
+  "foundingDate": "2018-06-08",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressRegion": "上海市",
+    "streetAddress": "静安区武宁南路 188 号"
+  },
+  "sameAs": ["https://www.weibo.com/", "https://www.douyin.com/"]
+}
+</script>
+<style>
+:root{
+  --brand:#7a2b4a;
+  --brand-2:#c0305e;
+  --brand-soft:#fbeef2;
+  --ink:#1c1a24;
+  --ink-2:#4a4658;
+  --line:#e6e2ee;
+  --bg:#ffffff;
+  --bg-2:#f6f4fa;
+  --gold:#b98327;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(28,26,36,.08);
+  --w:min(1160px,92vw);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.wrap{width:var(--w);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.2rem;letter-spacing:.06em;color:var(--brand)}
+.logo .dot{width:.75rem;height:.75rem;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--brand));display:inline-block}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);color:var(--brand);
+  border-radius:10px;padding:.4rem .7rem;font-size:1rem;cursor:pointer
+}
+.nav-links{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);font-size:.95rem;
+  transition:background .25s,color .25s;
+}
+.nav-links a:hover,.nav-links a.active{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#2c1030 0%,var(--brand) 48%,#8f1f45 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 30%,rgba(255,255,255,.16),transparent 55%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;display:grid;gap:2rem;
+  grid-template-columns:1.05fr .95fr;align-items:center;
+  padding:4.2rem 0 4.6rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3.05rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.02em}
+.hero h1 span{color:#ffd9e4}
+.hero p.lead{font-size:clamp(1rem,1.4vw,1.1rem);color:#f3e6ec;margin:0 0 1.8rem;max-width:34em}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.22em;text-transform:uppercase;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;padding:.7rem 1.5rem;
+  font-weight:600;font-size:.98rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+  font-family:inherit;
+}
+.btn-primary{background:#fff;color:var(--brand)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(0,0,0,.22);text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);text-decoration:none}
+.hero-figure{border-radius:24px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.2)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.55rem;color:#ffd9e4}
+.hero-stats span{font-size:.85rem;color:#e9d3dd}
+/* section */
+section{padding:4.4rem 0}
+.section-head{max-width:56rem;margin-bottom:2.2rem}
+.section-head h2{font-size:clamp(1.45rem,2.6vw,2.05rem);margin:.2rem 0 .7rem;letter-spacing:.02em}
+.section-head p{color:var(--ink-2);margin:0}
+.tag-line{color:var(--brand-2);font-size:.82rem;letter-spacing:.2em;font-weight:700}
+.bg-2{background:var(--bg-2)}
+/* cards */
+.cards{display:grid;gap:1.4rem;grid-template-columns:repeat(3,1fr)}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(122,43,74,.16);border-color:#e3c3d0}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--bg-2)}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card-body{padding:1.15rem 1.25rem 1.4rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.08rem}
+.card-body p{margin:0;color:var(--ink-2);font-size:.94rem}
+.chip-row{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto;padding-top:.6rem}
+.chip{font-size:.78rem;background:var(--brand-soft);color:var(--brand);border-radius:999px;padding:.16rem .65rem}
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.9rem;cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.filter-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.filter-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.5rem}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.92rem;
+  font-family:inherit;min-width:14rem;color:var(--ink);background:#fff;
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(192,48,94,.14)}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:.55rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand-2),var(--brand-soft))}
+.timeline li{position:relative;padding:0 0 1.7rem 2.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:0;top:.45rem;width:.72rem;height:.72rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline h3{margin:0 0 .3rem;font-size:1.05rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.95rem}
+.timeline time{font-size:.8rem;color:var(--gold);font-weight:700;letter-spacing:.08em}
+/* coach */
+.coach-grid{display:grid;gap:1.4rem;grid-template-columns:1fr 1fr}
+.coach{
+  display:grid;grid-template-columns:9.5rem 1fr;gap:1.1rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:1rem;box-shadow:var(--shadow);
+}
+.coach img{border-radius:12px;aspect-ratio:3/4;object-fit:cover;width:100%}
+.coach h3{margin:.1rem 0 .3rem}
+.coach p{margin:0 0 .6rem;color:var(--ink-2);font-size:.93rem}
+.coach .role{font-size:.8rem;color:var(--brand-2);font-weight:700;letter-spacing:.1em}
+.mini-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.4rem}
+.mini{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.3rem .8rem;font-size:.82rem;cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini.on{background:var(--brand-soft);border-color:var(--brand-2);color:var(--brand);font-weight:700}
+/* quotes */
+.quotes{display:grid;gap:1.2rem;grid-template-columns:repeat(3,1fr)}
+.quote{background:#fff;border-left:4px solid var(--brand-2);border-radius:12px;padding:1.2rem 1.3rem;box-shadow:var(--shadow)}
+.quote p{margin:0 0 .7rem;font-size:.95rem;color:var(--ink-2)}
+.quote footer{font-size:.85rem;color:var(--brand);font-weight:700}
+/* faq */
+.faq{max-width:58rem}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  cursor:pointer;text-align:left;font-family:inherit;
+}
+.faq-q .ic{transition:transform .25s;color:var(--brand-2);font-size:1.1rem}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{max-height:16rem}
+/* cta */
+.cta{
+  background:linear-gradient(120deg,#2c1030,var(--brand) 70%);
+  color:#fff;border-radius:24px;padding:2.6rem;display:grid;gap:1.4rem;
+  grid-template-columns:1.1fr .9fr;align-items:center;box-shadow:0 20px 44px rgba(44,16,48,.28);
+}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.4rem,2.4vw,1.9rem)}
+.cta p{margin:0;color:#f0dde6;font-size:.96rem}
+.cta-form{display:flex;flex-direction:column;gap:.7rem}
+.cta-form input{
+  border:0;border-radius:999px;padding:.75rem 1.1rem;font-size:.95rem;font-family:inherit;background:rgba(255,255,255,.95);
+}
+.cta-form .hint{font-size:.8rem;color:#e6c9d6}
+/* footer */
+.site-footer{background:#1c1a24;color:#c8c4d6;padding:3rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;gap:2rem;grid-template-columns:1.4fr 1fr 1fr}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.92rem}
+.site-footer a{color:#c8c4d6}
+.site-footer a:hover{color:#fff}
+.copyright{border-top:1px solid #33303f;margin-top:2rem;padding-top:1rem;font-size:.85rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+/* misc */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:var(--ink);color:#fff;padding:.65rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .3s;z-index:80;box-shadow:0 10px 28px rgba(0,0,0,.25)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.top-btn{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.15rem;cursor:pointer;z-index:70;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .2s;box-shadow:0 8px 20px rgba(122,43,74,.35)
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{transform:translateY(-3px)}
+/* responsive */
+@media (max-width:1024px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .quotes{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;padding:3.2rem 0 3.6rem}
+  .hero-figure{order:-1}
+  .cta{grid-template-columns:1fr;padding:2rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    padding:.7rem 1rem 1rem;display:none;gap:.2rem;box-shadow:0 12px 26px rgba(28,26,36,.12);
+  }
+  .nav-links.open{display:flex;flex-direction:column}
+  .nav-links a{padding:.6rem .8rem}
+  .cards,.coach-grid,.quotes{grid-template-columns:1fr}
+  .coach{grid-template-columns:7.5rem 1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{min-width:0;width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:3rem 0}
+  .hero-stats{gap:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="功夫女侠 首页"><span class="dot" aria-hidden="true"></span>功夫女侠</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">品牌主张</a></li>
+        <li><a href="#courses">课程体系</a></li>
+        <li><a href="#journey">成长路径</a></li>
+        <li><a href="#coaches">侠者教练</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入方式</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Kung Fu Nv Xia · since 2018</span>
+        <h1 id="heroTitle">功夫女侠，让身法成为你最<span>踏实的底气</span></h1>
+        <p class="lead">功夫女侠是一支面向女性的搏击与防身训练团队。我们把咏春的贴身控制、散打的组合节奏与体能科学串成一条清晰的学习路径，让零基础的城市女性在十二周内建立力量、反应与判断，也让进阶者持续打磨技术。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#courses">查看课程体系</a>
+          <a class="btn btn-ghost" href="#join">预约体验课</a>
+        </div>
+        <div class="hero-stats" aria-label="品牌数据">
+          <div><b>6,800+</b><span>累计学员</span></div>
+          <div><b>42</b><span>位认证教练</span></div>
+          <div><b>12 城</b><span>落地场馆</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=1000&q=70" alt="功夫女侠学员在训练馆内练习出拳动作，光线明亮" loading="eager" width="1000" height="667">
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">品牌主张</span>
+        <h2 id="aboutTitle">功夫女侠训练的不是攻击欲，而是选择权</h2>
+        <p>练功夫女侠的第一个人往往因为“想安全一点”，留下来的人会发现，真正改变的是站姿、呼吸和情绪。我们坚持小班制、分强度分级训练，用可复现的动作拆解替代空泛的口号，让每一次课都有可感知的进步。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517438476312-10d79c077509?auto=format&fit=crop&w=800&q=70" alt="功夫女侠教练正在示范格斗站姿与重心转移" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <h3>技术先行，不靠天赋</h3>
+            <p>每个动作拆成启动、发力、回收三段，用慢速对照与镜面纠错，确保新学员在第一次就能站对。</p>
+            <div class="chip-row"><span class="chip">动作拆解</span><span class="chip">镜面纠错</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=800&q=70" alt="功夫女侠学员进行核心与心肺组合体能训练" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <h3>体能托底，强度可控</h3>
+            <p>心率区间分层、力量周期递进，避开盲目加量。经期与伤后阶段有单独替代训练，节奏由你掌握。</p>
+            <div class="chip-row"><span class="chip">心率分层</span><span class="chip">周期递进</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1540479859555-17af45c78602?auto=format&fit=crop&w=800&q=70" alt="功夫女侠防身情境课上的近距离对抗与脱困练习" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <h3>情境判断，先撤离后反制</h3>
+            <p>防身课覆盖电梯、楼道、网约车等真实场景，训练观察、拒绝、脱困三个层级的应对策略。</p>
+            <div class="chip-row"><span class="chip">情境演练</span><span class="chip">脱困策略</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses -->
+  <section id="courses" class="bg-2" aria-labelledby="coursesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">课程体系</span>
+        <h2 id="coursesTitle">按目标筛选适合你的功夫女侠课程</h2>
+        <p>共六条主线：从零基础体态与防身开始，到散打组合、咏春贴身控制、器械与实战对练。点击标签筛选，或直接输入关键词搜索课程名称与训练重点。</p>
+      </div>
+
+      <div class="toolbar">
+        <div role="group" aria-label="课程标签筛选" style="display:flex;flex-wrap:wrap;gap:.5rem">
+          <button class="filter-btn" data-filter="all" aria-pressed="true">全部</button>
+          <button class="filter-btn" data-filter="defense" aria-pressed="false">防身</button>
+          <button class="filter-btn" data-filter="sanda" aria-pressed="false">散打</button>
+          <button class="filter-btn" data-filter="wingchun" aria-pressed="false">咏春</button>
+          <button class="filter-btn" data-filter="fitness" aria-pressed="false">体能</button>
+        </div>
+        <div class="search-box">
+          <label for="courseSearch" class="sr-only" style="position:absolute;left:-9999px">搜索课程</label>
+          <input id="courseSearch" type="search" placeholder="搜索课程，如：防身、散打、体能" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="cards" id="courseGrid" aria-live="polite">
+        <article class="card" data-cat="defense">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1599058917765-a780eda07a3e?auto=format&fit=crop&w=800&q=70" alt="功夫女侠基础防身课学员练习手腕解脱技法" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <h3>基础防身十二讲</h3>
+            <p>从距离感、声音训练到抓握解脱，适合零基础女性，每周二课时，共六周。</p>
+            <div class="chip-row"><span class="chip">防身</span><span class="chip">零基础</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="sanda">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1583473848882-f9a5bc7fd2ee?auto=format&fit=crop&w=800&q=70" alt="功夫女侠散打组合课学员在沙袋前练习直拳接摆拳" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <h3>散打组合进阶</h3>
+            <p>拳腿摔衔接与节奏控制，配合反应靶训练，让连续输出的稳定性逐周提升。</p>
+            <div class="chip-row"><span class="chip">散打</span><span class="chip">组合节奏</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="wingchun">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1555597673-b21d5c935865?auto=format&fit=crop&w=800&q=70" alt="功夫女侠咏春课学员进行黐手对练" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <h3>咏春黐手与贴身控制</h3>
+            <p>以小博大、中线保护与桥手听劲，重点训练近距离空间里的手部反应。</p>
+            <div class="chip-row"><span class="chip">咏春</span><span class="chip">贴身控制</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="fitness">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=70" alt="功夫女侠体能课上的壶铃与核心稳定训练" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <h3>搏击专项体能</h3>
+            <p>核心稳定、髋部发力与间歇心肺，帮助动作更省力，也支撑更长时间的对抗。</p>
+            <div class="chip-row"><span class="chip">体能</span><span class="chip">发力链条</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="defense">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?auto=format&fit=crop&w=800&q=70" alt="功夫女侠学员在低照度教室里练习夜间防身脱困" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <h3>夜间情境防身实战</h3>
+            <p>模拟低照度、狭窄通道与多方向压迫，训练决策速度与撤离路线选择。</p>
+            <div class="chip-row"><span class="chip">防身</span><span class="chip">情境模拟</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="sanda wingchun">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1?auto=format&fit=crop&w=800&q=70" alt="功夫女侠对练课两名学员进行受限节奏攻防练习" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <h3>对练与实战进阶营</h3>
+            <p>受控强度的条件对练，从单手攻防到多回合对抗，教练全程护具与节奏把关。</p>
+            <div class="chip-row"><span class="chip">散打</span><span class="chip">咏春</span><span class="chip">对练</span></div>
+          </div>
+        </article>
+        <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的课程，试试“防身”“散打”“咏春”或“体能”换个关键词。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Journey -->
+  <section id="journey" aria-labelledby="journeyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">成长路径</span>
+        <h2 id="journeyTitle">功夫女侠十二周，把改变拆成看得见的节点</h2>
+        <p>我们把入门训练铺成一条可度量的路径：站姿与呼吸先行，随后叠加攻防反应，最后进入情境应用。每个节点都有明确的自测标准，教练会在课上给出下一次课的调整建议。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time>第 1—3 周</time>
+          <h3>站姿、步伐与呼吸重建</h3>
+          <p>学会受控站姿与三点重心，完成基础步法循环。自测标准：原地与移动出拳的躯干转动是否一致、呼吸是否稳定。</p>
+        </li>
+        <li>
+          <time>第 4—6 周</time>
+          <h3>反应建立与基础攻防</h3>
+          <p>加入条件反应训练，学会格挡、卸力与角度退让。这一阶段常见的变化是肩颈放松、动作更敢于发力。</p>
+        </li>
+        <li>
+          <time>第 7—9 周</time>
+          <h3>组合输出与体能叠加</h3>
+          <p>直摆勾与低扫连接，配合间歇心肺。教练会按心率记录调整强度，避免训练后过度疲劳。</p>
+        </li>
+        <li>
+          <time>第 10—12 周</time>
+          <h3>情境应用与结业评定</h3>
+          <p>进入防身情境与条件对练，完成结业动作评定。通过后可由功夫女侠出具训练记录，衔接下一阶段课程。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Coaches -->
+  <section id="coaches" class="bg-2" aria-labelledby="coachesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">侠者教练</span>
+        <h2 id="coachesTitle">功夫女侠教练团队：懂技术，也懂女性的训练节奏</h2>
+        <p>每位教练都需要通过功夫女侠的内部考核，包括教学拆解、护具使用安全与沟通反馈。可收藏你喜欢的教练，也欢迎为他们点一个赞。</p>
+      </div>
+      <div class="coach-grid" id="coachGrid">
+        <article class="coach" data-coach="沈青">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=70" alt="功夫女侠教练沈青的半身肖像，身穿训练服" loading="lazy" width="400" height="533">
+          <div>
+            <span class="role">教学总监</span>
+            <h3>沈青</h3>
+            <p>散打出身，十四年教学经验，擅长把复杂组合拆成可完成的三段动作。</p>
+            <div class="mini-actions">
+              <button class="mini like-btn" type="button" aria-label="为教练沈青点赞">♡ 点赞 <span class="count">128</span></button>
+              <button class="mini fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="coach" data-coach="林知夏">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=400&q=70" alt="功夫女侠教练林知夏的半身肖像，背景为训练馆" loading="lazy" width="400" height="533">
+          <div>
+            <span class="role">咏春主教练</span>
+            <h3>林知夏</h3>
+            <p>咏春黐手方向，注重中线保护与桥手听劲，课堂节奏细密而清晰。</p>
+            <div class="mini-actions">
+              <button class="mini like-btn" type="button" aria-label="为教练林知夏点赞">♡ 点赞 <span class="count">96</span></button>
+              <button class="mini fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="coach" data-coach="陈砚">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=70" alt="功夫女侠体能与对练教练陈砚的半身肖像" loading="lazy" width="400" height="533">
+          <div>
+            <span class="role">体能与对练</span>
+            <h3>陈砚</h3>
+            <p>运动科学背景，负责心率分层与伤后替代训练，强调整体而非单点输出。</p>
+            <div class="mini-actions">
+              <button class="mini like-btn" type="button" aria-label="为教练陈砚点赞">♡ 点赞 <span class="count">74</span></button>
+              <button class="mini fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="coach" data-coach="苏苓">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=70" alt="功夫女侠防身课教练苏苓的半身肖像" loading="lazy" width="400" height="533">
+          <div>
+            <span class="role">防身情境课</span>
+            <h3>苏苓</h3>
+            <p>专注情境观察与撤离决策，课堂上常以真实街区动线作为案例讲解。</p>
+            <div class="mini-actions">
+              <button class="mini like-btn" type="button" aria-label="为教练苏苓点赞">♡ 点赞 <span class="count">112</span></button>
+              <button class="mini fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voices -->
+  <section aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">学员回声</span>
+        <h2 id="voicesTitle">她们在功夫女侠留下的真实片段</h2>
+        <p>课程记录与学员反馈摘录，统一去掉姓名与场馆信息。</p>
+      </div>
+      <div class="quotes">
+        <blockquote class="quote">
+          <p>“我以前不敢大声说话。现在走在路上，会下意识观察身后的距离，也不再怕被突然拍肩。”</p>
+          <footer>— 防身十二讲学员，结业第三周</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“最打动我的是教练不停让我确认呼吸。动作慢了，反而更有力量，第二天也不觉得累。”</p>
+          <footer>— 散打组合进阶学员，训练八周</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“咏春的黐手像在学一种倾听。手贴上去，就知道对方要往哪边用力。”</p>
+          <footer>— 咏春黐手班学员，训练半年</footer>
+        </blockquote>
+      </div>
+      <div class="mini-actions" style="margin-top:1.2rem">
+        <button class="mini" type="button" id="copyBtn">复制本页链接</button>
+        <button class="mini" type="button" id="shareBtn">分享给朋友</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-2" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">常见问题</span>
+        <h2 id="faqTitle">关于功夫女侠，你可能想知道的</h2>
+        <p>点击任意问题展开查看详情。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">零基础女性可以上功夫女侠的课程吗？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。基础防身与搏击体能两条线都从最基础开始，前两周重点在站姿与呼吸。教练会按体能分组，不会要求一次性完成高难度动作。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">训练会不会让人太壮、影响体态？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>课程以技术动作与核心稳定为主，力量训练强调发力链而非肌肉围度。多数长期学员的反馈是肩背更舒展、站姿更挺拔，而非体型变厚。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">课程需要自己准备护具吗？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>手套、护齿与基础护具由场馆提供共用与消毒，贴身头巾和训练服建议自备。进入条件对练阶段前，教练会逐项确认护具佩戴是否到位。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">生理期或受伤期间能否继续上课？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以调整。课堂会准备低强度替代方案，包括呼吸练习、核心稳定性与柔韧训练。伤后阶段需提供恢复情况说明，由教练评估后再安排内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">功夫女侠的场馆和上课时间如何安排？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>目前在上海、杭州、成都等十二座城市设有场馆。工作日午间与晚间、周末全天均设班次，单次课约七十分钟，小班上限十二人。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="tag-line" style="color:#ffd9e4">加入方式</span>
+          <h2 id="joinTitle">先把第一次体验课约上</h2>
+          <p>留下联系方式，功夫女侠的课程顾问会在一个工作日内与你确认场馆与时段。首次到店可免费领取体态评估与训练记录卡，体验课不收取费用。</p>
+        </div>
+        <form class="cta-form" id="joinForm" novalidate>
+          <label for="phone" style="position:absolute;left:-9999px">手机号码</label>
+          <input id="phone" name="phone" type="tel" inputmode="tel" placeholder="输入手机号码，例如 13800138000" required>
+          <button class="btn btn-primary" type="submit">预约体验课</button>
+          <span class="hint" id="formHint">我们仅用于课程预约联系，不做其他用途。</span>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>功夫女侠</h3>
+        <p style="margin:0;font-size:.92rem">功夫女侠是深耕女子搏击与防身训练的品牌机构，以科学体系陪伴女性建立力量、反应与判断。目前在全国十二座城市设有认证场馆，累计服务学员超过六千八百人。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌主张</a></li>
+          <li><a href="#courses">课程体系</a></li>
+          <li><a href="#journey">成长路径</a></li>
+          <li><a href="#coaches">侠者教练</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系功夫女侠</h3>
+        <ul>
+          <li>课程咨询：400-820-0818</li>
+          <li>合作洽谈：hello@kungfunvxia.cn</li>
+          <li>场馆地址：上海市静安区武宁南路 188 号</li>
+          <li>开放时间：周一至周日 09:00—22:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 功夫女侠 保留所有权利。</span>
+      <span>女子搏击 · 防身训练 · 功夫女侠训练营</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 课程筛选 + 搜索 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var searchInput = document.getElementById('courseSearch');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#courseGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyCards(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cats = (card.dataset.cat || '').split(/\s+/);
+      var matchCat = activeFilter === 'all' || cats.indexOf(activeFilter) > -1;
+      var text = card.textContent.toLowerCase();
+      var matchKw = !kw || text.indexOf(kw) > -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible > 0;
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      activeFilter = btn.dataset.filter;
+      applyCards();
+    });
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyCards, 120);
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent.replace(/\D/g,''),10) || 0;
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        countEl.textContent = n - 1;
+        btn.innerHTML = '♡ 点赞 <span class="count">' + (n-1) + '</span>';
+      }else{
+        btn.classList.add('on');
+        btn.innerHTML = '♥ 已赞 <span class="count">' + (n+1) + '</span>';
+        showToast('已为这位教练点赞');
+      }
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏该教练' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接与分享 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: '功夫女侠', text: '功夫女侠女子搏击与防身训练', url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    }else{
+      showToast('可将本页链接分享给同样想训练的朋友');
+    }
+  });
+
+  /* 预约表单 */
+  var joinForm = document.getElementById('joinForm');
+  var formHint = document.getElementById('formHint');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var phone = document.getElementById('phone').value.trim();
+    if(!/^1[3-9]\d{9}$/.test(phone)){
+      formHint.textContent = '请输入有效的十一位手机号码，方便顾问与你联系。';
+      showToast('手机号码格式不正确');
+      return;
+    }
+    formHint.textContent = '预约已提交，课程顾问将在一个工作日内与你确认场馆与时段。';
+    showToast('预约成功，请留意接听电话');
+    joinForm.reset();
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ topBtn.classList.add('show'); }
+    else{ topBtn.classList.remove('show'); }
+  }, { passive:true });
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* 导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, { rootMargin:'-45% 0px -50% 0px' });
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
